@@ -10,7 +10,7 @@
 
 | Plataforma | Descarga | |
 | --- | --- | --- |
-| 🪟 **Windows** (10/11, 64 bits) | [Nemesis-1.3.0.msi](https://github.com/danimnr/NEMESIS-descargas/releases/download/pc/Nemesis-1.3.0.msi) | Se actualiza sola |
+| 🪟 **Windows** (10/11, 64 bits) | [Nemesis-1.3.1.msi](https://github.com/danimnr/NEMESIS-descargas/releases/download/pc/Nemesis-1.3.1.msi) | Se actualiza sola |
 | 🐧 **Linux** (Debian/Ubuntu, x64) | [Nemesis-1.1.0-linux-x64.deb](https://github.com/danimnr/NEMESIS-descargas/releases/download/pc/Nemesis-1.1.0-linux-x64.deb) | Versión anterior, sin actualización automática |
 | 🤖 **Android** | Muy pronto | Se actualizará sola |
 
