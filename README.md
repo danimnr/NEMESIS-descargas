@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | 🪟 **Windows** (10/11, 64 bits) | [Nemesis-1.3.1.msi](https://github.com/danimnr/NEMESIS-descargas/releases/download/pc/Nemesis-1.3.1.msi) | Se actualiza sola |
 | 🐧 **Linux** (Debian/Ubuntu, x64) | [Nemesis-1.1.0-linux-x64.deb](https://github.com/danimnr/NEMESIS-descargas/releases/download/pc/Nemesis-1.1.0-linux-x64.deb) | Versión anterior, sin actualización automática |
-| 🤖 **Android** | Muy pronto | Se actualizará sola |
+| 🤖 **Android** | Muy pronto | La app avisa cuando haya versión nueva |
 
 > Windows puede avisar de «editor desconocido» porque el instalador no está firmado con un certificado comercial: pulsa **Más información → Ejecutar de todas formas**.
 
@@ -24,13 +24,13 @@
 | 🎵 **Música** | Solo audio con portada, sigue sonando en segundo plano, cola sin cortes, Me gusta y listas propias |
 | 🎙️ **Podcasts** | Programas, episodios guardados para después y recientes |
 | 🔔 **Seguir canales** | Canales, artistas y programas, sin necesidad de cuenta |
-| 🔄 **Se actualiza sola** | Al abrirla avisa de la versión nueva y la instala |
+| 🔔 **Avisa de versiones nuevas** | Al abrirla dice si hay una; la descargas tú desde aquí |
 
 ## Instalar en Android
 
 1. Desde el móvil, descarga `Nemesis.apk` de [la sección de Android](https://github.com/danimnr/NEMESIS-descargas/releases) cuando esté publicado.
 2. Ábrelo y permite instalar apps desde tu navegador cuando Android lo pida.
-3. Listo. Las siguientes versiones las ofrece la propia app.
+3. Listo. Cuando haya una versión nueva, la app avisa al abrirla: descárgala aquí e instálala encima, sin perder tus datos.
 
 Hace falta Android 10 o superior en un móvil de 64 bits (ARM64).
 
@@ -38,7 +38,7 @@ Hace falta Android 10 o superior en un móvil de 64 bits (ARM64).
 
 - Sin registro, sin analíticas y sin servidores propios.
 - Tus listas y seguidos se quedan en el móvil.
-- La app habla con YouTube para el contenido y con GitHub para buscar actualizaciones.
+- La app habla con YouTube para el contenido y con GitHub para saber si hay una versión nueva.
 
 ---
 
