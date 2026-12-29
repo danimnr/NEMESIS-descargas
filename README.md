@@ -1,15 +1,22 @@
 <p align="center"><img src="img/banner.svg" alt="Nemesis: vídeos, música y podcasts sin anuncios" width="100%"></p>
 
 <p align="center">
-  <img alt="Android 10 o superior" src="https://img.shields.io/badge/Android-10%2B-fb0125?style=for-the-badge&logo=android&logoColor=white">
+  <img alt="Android, Windows y Linux" src="https://img.shields.io/badge/Android%20%C2%B7%20Windows%20%C2%B7%20Linux-fb0125?style=for-the-badge">
   <img alt="Sin anuncios" src="https://img.shields.io/badge/anuncios-0-b10020?style=for-the-badge">
   <a href="https://ko-fi.com/danidev_mnr"><img alt="Apóyame en Ko-fi" src="https://img.shields.io/badge/Ko--fi-ap%C3%B3yame-fb0125?style=for-the-badge&logo=kofi&logoColor=white"></a>
 </p>
 
-<h2 align="center"><a href="https://github.com/danimnr/NEMESIS-descargas/releases">⬇️ Descargar</a></h2>
-<p align="center"><sub>La primera versión se publicará en breve.</sub></p>
+<h2 align="center">⬇️ Descargar</h2>
 
-## Qué hace
+| Plataforma | Descarga | |
+| --- | --- | --- |
+| 🪟 **Windows** (10/11, 64 bits) | [Nemesis-1.3.0.msi](https://github.com/danimnr/NEMESIS-descargas/releases/download/pc/Nemesis-1.3.0.msi) | Se actualiza sola |
+| 🐧 **Linux** (Debian/Ubuntu, x64) | [Nemesis-1.1.0-linux-x64.deb](https://github.com/danimnr/NEMESIS-descargas/releases/download/pc/Nemesis-1.1.0-linux-x64.deb) | Versión anterior, sin actualización automática |
+| 🤖 **Android** | Muy pronto | Se actualizará sola |
+
+> Windows puede avisar de «editor desconocido» porque el instalador no está firmado con un certificado comercial: pulsa **Más información → Ejecutar de todas formas**.
+
+## Qué hace en Android
 
 | | |
 | --- | --- |
@@ -25,9 +32,9 @@ Tu portada, tus suscripciones, historial, Ver más tarde, vídeos que te gustan 
 
 > Nemesis no es una app oficial. Google podría limitar la cuenta que uses con ella. Sin iniciar sesión, la app funciona igual con el resto de funciones.
 
-## Instalar
+## Instalar en Android
 
-1. Desde el móvil, descarga `Nemesis.apk` de la [última versión](https://github.com/danimnr/NEMESIS-descargas/releases).
+1. Desde el móvil, descarga `Nemesis.apk` de [la sección de Android](https://github.com/danimnr/NEMESIS-descargas/releases) cuando esté publicado.
 2. Ábrelo y permite instalar apps desde tu navegador cuando Android lo pida.
 3. Listo. Las siguientes versiones las ofrece la propia app.
 
