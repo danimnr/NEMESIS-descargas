@@ -26,12 +26,6 @@
 | 🔔 **Seguir canales** | Canales, artistas y programas, sin necesidad de cuenta |
 | 🔄 **Se actualiza sola** | Al abrirla avisa de la versión nueva y la instala |
 
-### Con tu cuenta de YouTube (opcional, en pruebas)
-
-Tu portada, tus suscripciones, historial, Ver más tarde, vídeos que te gustan y tus listas. Lo que ves en Nemesis cuenta para tus recomendaciones.
-
-> Nemesis no es una app oficial. Google podría limitar la cuenta que uses con ella. Sin iniciar sesión, la app funciona igual con el resto de funciones.
-
 ## Instalar en Android
 
 1. Desde el móvil, descarga `Nemesis.apk` de [la sección de Android](https://github.com/danimnr/NEMESIS-descargas/releases) cuando esté publicado.
@@ -43,7 +37,7 @@ Hace falta Android 10 o superior en un móvil de 64 bits (ARM64).
 ## Privacidad
 
 - Sin registro, sin analíticas y sin servidores propios.
-- Tus listas y seguidos se quedan en el móvil. Si inicias sesión, la contraseña la escribes en la página de Google y la sesión se guarda solo en tu teléfono.
+- Tus listas y seguidos se quedan en el móvil.
 - La app habla con YouTube para el contenido y con GitHub para buscar actualizaciones.
 
 ---
